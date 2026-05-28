@@ -167,10 +167,10 @@ st.dataframe(
 # HEATMAP SIMPLE
 # =========================
 
-st.subheader("Mapa de Calor")
+#st.subheader("Mapa de Calor")
 
-st.write(
-    matriz_transicion.style
-    .background_gradient(cmap="Blues")
-    .format("{:.2f}")
-)
+#st.write(
+#    matriz_transicion.style
+#    .background_gradient(cmap="Blues")
+#    .format("{:.2f}")
+#)
